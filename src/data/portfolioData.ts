@@ -48,6 +48,15 @@ export const PORTFOLIO_DATA = {
       liveUrl: 'https://recleaguefantasy.com',
     },
     {
+      id: 'pokeparty',
+      title: 'PokéParty',
+      summary:
+        'Real-time Pokémon trivia party game: friends join a room, take turns naming answers, and the last trainer standing wins.',
+      tags: ['TypeScript', 'Next.js', 'Socket.IO', 'React', 'Tailwind'],
+      githubUrl: 'https://github.com/nparimoo13/PokeParty',
+      liveUrl: 'https://pokeparty.online',
+    },
+    {
       id: 'showdown-support',
       title: 'ShowdownSupport',
       summary:
